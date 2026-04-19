@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body {
+  background-color: white;
+  color: #0f172a;
+  /* dark blue text */
+  font-family: system-ui, sans-serif;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
